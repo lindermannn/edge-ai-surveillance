@@ -4,16 +4,36 @@
 
 ## Español
 
-Implementé y validé Numen Vision para NUMEN SpA. El sistema detecta actividad en el dispositivo, procesa eventos y envía alertas. Está diseñado para gestionar varias instalaciones y clientes desde un panel centralizado, con monitoreo y soporte remoto en un modelo tipo SaaS.
+Desarrollé Numen Vision para NUMEN SpA con el fin de detectar actividad localmente en hardware perimetral y enviar alertas para eventos seleccionados. Optimicé un modelo de detección para cámaras con vista cenital e integré la detección, el procesamiento de eventos y un panel de control.
 
-Ajusté un modelo de visión para cámaras cenitales y validé el sistema en banco y en una instalación residencial de prueba.
+El sistema está diseñado para atender a varios clientes y gestionar sus instalaciones desde una plataforma centralizada, con monitoreo y soporte remoto. Combina procesamiento local de video con servicios en la nube, siguiendo un modelo SaaS para la gestión del servicio.
 
-**Stack** — Python, FastAPI, SQLite, OpenCV, fine-tuning de modelos de visión, RKNN, FFmpeg, go2rtc, JavaScript, Google Cloud, Docker y GitHub Actions.
+La validación incluyó una prueba en banco con reproducción de video y pruebas posteriores con una cámara física en una instalación residencial de prueba. Utilicé esas pruebas para revisar las detecciones y el comportamiento de las alertas.
+
+### Stack tecnológico
+
+- **Visión por computador:** fine-tuning de modelos de detección, OpenCV, NumPy y seguimiento de objetos con ByteTrack.
+- **Inferencia en el dispositivo:** ONNX Runtime, RKNN y aceleración por NPU Rockchip.
+- **Video y cámaras IP:** FFmpeg, go2rtc, RTSP, ONVIF y WebRTC.
+- **Backend y datos:** Python, FastAPI, APIs REST y SQLite.
+- **Panel web:** HTML, CSS, JavaScript y aplicación web progresiva (PWA).
+- **Infraestructura y alertas:** Linux, systemd, Caddy, Google Cloud Compute Engine y Telegram Bot API.
+- **Validación y herramientas de desarrollo:** pruebas automatizadas, GitHub Actions y Docker para validación y preparación de modelos.
 
 ## English
 
-I implemented and validated Numen Vision for NUMEN SpA. The system detects activity on-device, processes events, and sends alerts. It is designed to manage multiple customers and installations from a central dashboard, with remote monitoring and support through a SaaS-style model.
+I developed Numen Vision for NUMEN SpA to detect activity locally on edge hardware and send alerts for selected events. I fine-tuned an object detection model for overhead camera views and integrated detection, event processing, and a dashboard.
 
-I fine-tuned a vision model for overhead camera views and validated the system in bench tests and a residential test installation.
+The system is designed to serve multiple customers and manage their installations from a central platform with remote monitoring and support. It combines local video processing with cloud services in a SaaS-style service model.
 
-**Stack** — Python, FastAPI, SQLite, OpenCV, vision model fine-tuning, RKNN, FFmpeg, go2rtc, JavaScript, Google Cloud, Docker, and GitHub Actions.
+Validation included a bench test with replayed video and later tests with a physical camera in a residential test environment. I used these tests to review detections and alert behavior.
+
+### Technology stack
+
+- **Computer vision:** object detection model fine-tuning, OpenCV, NumPy, and object tracking with ByteTrack.
+- **On-device inference:** ONNX Runtime, RKNN, and Rockchip NPU acceleration.
+- **Video and IP cameras:** FFmpeg, go2rtc, RTSP, ONVIF, and WebRTC.
+- **Backend and data:** Python, FastAPI, REST APIs, and SQLite.
+- **Web dashboard:** HTML, CSS, JavaScript, and a progressive web app (PWA).
+- **Infrastructure and alerts:** Linux, systemd, Caddy, Google Cloud Compute Engine, and the Telegram Bot API.
+- **Validation and development tooling:** automated tests, GitHub Actions, and Docker for validation and model preparation.
